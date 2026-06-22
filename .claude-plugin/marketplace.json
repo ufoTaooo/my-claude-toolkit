@@ -1,0 +1,23 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "my-claude-toolkit",
+  "owner": {
+    "name": "M Tao",
+    "email": "peachmytao@gmail.com"
+  },
+  "description": "Personal Claude Code toolkit. Practical plugins that fix real workflow gaps.",
+  "plugins": [
+    {
+      "name": "history-tools",
+      "source": "./plugins/history-tools",
+      "description": "Relocate Claude Code session history when you move or rename a project directory.",
+      "version": "0.1.0",
+      "author": {
+        "name": "M Tao",
+        "email": "peachmytao@gmail.com"
+      },
+      "license": "MIT",
+      "keywords": ["history", "resume", "sessions", "migration"]
+    }
+  ]
+}

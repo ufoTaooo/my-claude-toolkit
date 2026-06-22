@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "history-tools",
+  "displayName": "History Tools",
+  "version": "0.1.0",
+  "description": "Relocate Claude Code session history when you move or rename a project directory, so `claude --resume` and `--continue` keep finding it.",
+  "author": {
+    "name": "M Tao",
+    "email": "peachmytao@gmail.com"
+  },
+  "homepage": "https://github.com/peachmytao/my-claude-toolkit/tree/main/plugins/history-tools",
+  "repository": "https://github.com/peachmytao/my-claude-toolkit",
+  "license": "MIT",
+  "keywords": ["history", "resume", "continue", "sessions", "migration", "projects"]
+}
