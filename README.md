@@ -1,5 +1,7 @@
 # my-claude-toolkit
 
+[![CI](https://github.com/ufoTaooo/my-claude-toolkit/actions/workflows/ci.yml/badge.svg)](https://github.com/ufoTaooo/my-claude-toolkit/actions/workflows/ci.yml)
+
 A personal [Claude Code](https://code.claude.com) **plugin marketplace** —
 small, practical plugins that fix real workflow gaps.
 
