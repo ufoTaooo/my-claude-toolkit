@@ -14,11 +14,11 @@ small, practical plugins that fix real workflow gaps.
 Add this marketplace, then install the plugin you want:
 
 ```
-/plugin marketplace add peachmytao/my-claude-toolkit
+/plugin marketplace add ufoTaooo/my-claude-toolkit
 /plugin install history-tools@my-claude-toolkit
 ```
 
-(Replace `peachmytao/my-claude-toolkit` with the actual `owner/repo` if you fork
+(Replace `ufoTaooo/my-claude-toolkit` with the actual `owner/repo` if you fork
 or rename it.)
 
 To update later:

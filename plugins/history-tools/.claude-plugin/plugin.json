@@ -8,8 +8,8 @@
     "name": "M Tao",
     "email": "peachmytao@gmail.com"
   },
-  "homepage": "https://github.com/peachmytao/my-claude-toolkit/tree/main/plugins/history-tools",
-  "repository": "https://github.com/peachmytao/my-claude-toolkit",
+  "homepage": "https://github.com/ufoTaooo/my-claude-toolkit/tree/main/plugins/history-tools",
+  "repository": "https://github.com/ufoTaooo/my-claude-toolkit",
   "license": "MIT",
   "keywords": ["history", "resume", "continue", "sessions", "migration", "projects"]
 }
