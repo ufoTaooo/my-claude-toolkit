@@ -10,6 +10,7 @@ small, practical plugins that fix real workflow gaps.
 | Plugin                                        | What it does                                                                                  |
 | --------------------------------------------- | --------------------------------------------------------------------------------------------- |
 | [`history-tools`](./plugins/history-tools/)   | Relocate Claude Code session history when you move/rename a project, so `--resume` keeps working. |
+| [`verify-edge-extension`](./plugins/verify-edge-extension/) | Load an unpacked MV3 browser extension in real Edge and run your end-to-end scenarios, asserting real browser state via the service worker. |
 
 ## Install
 

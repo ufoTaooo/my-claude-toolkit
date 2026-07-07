@@ -1,0 +1,10 @@
+{
+  "name": "verify-edge-extension",
+  "private": true,
+  "type": "module",
+  "version": "0.1.0",
+  "description": "Reusable Playwright harness that loads an unpacked MV3 extension in real Edge and runs project-supplied scenarios.",
+  "dependencies": {
+    "playwright": "^1.48.0"
+  }
+}

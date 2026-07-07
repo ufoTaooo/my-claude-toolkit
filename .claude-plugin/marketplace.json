@@ -18,6 +18,18 @@
       },
       "license": "MIT",
       "keywords": ["history", "resume", "sessions", "migration"]
+    },
+    {
+      "name": "verify-edge-extension",
+      "source": "./plugins/verify-edge-extension",
+      "description": "Load an unpacked MV3 browser extension in real Microsoft Edge (Playwright) and run project-supplied scenarios, asserting real browser state via the extension service worker.",
+      "version": "0.1.0",
+      "author": {
+        "name": "M Tao",
+        "email": "peachmytao@gmail.com"
+      },
+      "license": "MIT",
+      "keywords": ["extension", "edge", "mv3", "playwright", "e2e", "smoke-test"]
     }
   ]
 }

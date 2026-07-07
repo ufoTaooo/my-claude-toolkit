@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "verify-edge-extension",
+  "displayName": "Verify Edge Extension",
+  "version": "0.1.0",
+  "description": "End-to-end smoke-test harness that loads an unpacked MV3 browser extension in real Microsoft Edge (Playwright) and runs project-supplied scenarios, asserting real browser state via the extension service worker.",
+  "author": {
+    "name": "M Tao",
+    "email": "peachmytao@gmail.com"
+  },
+  "homepage": "https://github.com/ufoTaooo/my-claude-toolkit/tree/main/plugins/verify-edge-extension",
+  "repository": "https://github.com/ufoTaooo/my-claude-toolkit",
+  "license": "MIT",
+  "keywords": ["extension", "edge", "mv3", "playwright", "e2e", "smoke-test", "browser-extension"]
+}
